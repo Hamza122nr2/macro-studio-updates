@@ -1,5 +1,37 @@
 # Changelog
 
+## Unreleased
+
+---
+
+## v17.00
+
+- **A whole new Macro Studio** — rebuilt from the ground up: every window, menu and box springs open from where you clicked and shrinks back when it closes. Your macros, pictures, settings and Discord bot carry over by themselves
+- **New step editors** — every editor was redone: fewer words, live previews, and one "Image / color detect" for pictures and colours. Hover a short name like Lock or Limit to see what it does
+- **New screen pickers** — picking a point, an area, a colour or a picture freezes the screen first, so nothing moves while you pick, on every monitor
+- **Read text, redesigned** — reading a number or text from the screen is simpler to set up and shows what it reads right away
+- **Mini window and Settings in their own windows** — switching between Mini and the full editor glides; Settings opens next to the app
+- **Safer links from other people's macros** — Open link steps from a macro made on another PC ask before opening anything that isn't a website or a known app (Roblox, Discord, Steam...). Known Windows tricks (ms-msdt, search-ms and friends) never open. Your own links never ask
+- **Safer shared files** — opening a macro checks it first: oversized or broken files are refused, anything pretending to be a picture is removed, and network paths are cleared. You get one line saying what was cleaned
+- **Share without your webhooks** — Copy file asks if you want to remove your Discord webhook links first, so nobody else can post in your channel
+- **Safer webhooks from other people's macros** — a Send Discord message step from a macro made on another PC asks before it posts (it could send your screen to someone else's server). Your own webhooks never ask
+- **Discord remote commands slowed down** — cmd, admincmd and ps can run 5 times a minute at most, so a stolen Discord account can't flood your PC
+- **Signed updates** — the app only installs an update signed by Macro Studio, so a fake download is refused
+- **New installer** — a normal Windows setup with shortcuts, Start with Windows and double-click to open .macstudio files. Updating from the old version keeps everything
+- **Help menu** — Action Reference (search every step, add it with one click), Keyboard Shortcuts with your own hotkeys, and About
+- **Follow window** — pick your game window once (the Follow window button next to Loops) and every click, area and picture follows it wherever it is and whatever its size. With several clients, the one in front when you press Play is used the whole run; a minimised window is brought back, and a closed one is waited for
+- **Create UI, rebuilt** — design your own control window by dragging cards in: they snap into line when you line them up and can never overlap or stick out. The designer shows exactly the window you'll get, and "Try it" lets you press the buttons first. Start from one of 3 layouts, pick each card's colour and icon, add groups and pages
+- **Create UI buttons work properly** — when the macro reaches your window it now waits there: Start goes on from that step (it used to start the whole macro over) and Run step buttons really jump to their step (they used to do nothing). The button whose step is playing glows, loadout choices are saved, and Status, Step, Time and Loop update live. Old designs open converted
+- **UI sounds** — short, soft, low sounds for clicks, opening and closing, dropping, deleting, errors and done things. Settings > General > Sounds: turn them off, set the volume, pick one of 3 sounds per kind or use your own file
+- **Find it by picture** — right-click a click step > Find it by picture, drag a box around the game button, and the click finds that button wherever it is, even when the window moved or changed size. Recorded smart clicks now also look in the right place when you use Follow window
+- **More in the step menu** — Edit, Move to folder, Move folder up / down, Protect / Unlock folder, and Uncombine / Protect / Unlock loadout. Open also takes old .zip exports and Macro Recorder .mrf files
+- **Clearer debugger** — click HAMZA / DEBUG to see each step as it plays, with its number (click it to jump there). Picture checks say Found or Not found with a match bar and a hint like "so close, lower Match %". Test detection shows the match and both pictures right in the log
+- **Editors keep everything** — pressing OK in a step editor no longer drops settings that editor doesn't show
+- **Recently deleted** — deleting a saved macro keeps it at the bottom of Files for 30 days; one click restores it
+- **Discord bot only listens to you** — with "Your Discord user ID" left empty, anyone in the command channel could control your PC through the bot, including running commands. The bot now needs your user ID and ignores everyone else; Settings tells you if it's missing
+
+---
+
 ## v16.02
 
 - **Editors no longer vanish and freeze the app** — ticking a box that shows or hides part of an editor (like "No timeout (search until found)", "Limit tries" or "Move & click on image location") made the editor disappear while it still held the app, so nothing could be clicked anymore. Every box works again
