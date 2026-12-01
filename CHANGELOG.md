@@ -4,6 +4,18 @@
 
 ---
 
+## v17.01
+
+- **Hotkeys work while Macro Studio is in front** — Play, Record, the auto clicker and Ctrl+G did nothing while one of Macro Studio's own windows had focus, and "press a key" for a new hotkey never caught the key. Both work everywhere now
+- **Hotkeys can't stop working anymore** — if the PC was busy for a moment, Windows could switch off Macro Studio's hotkeys until the next restart. That can't happen now
+- **Draw, made simple** — Ctrl+G freezes the screen and you draw straight away. Pick a colour and one of 3 sizes, Undo or Clear, then Done brings the live screen back with your marks still on top (clicks go through them). Ctrl+G again draws more; X removes the marks
+- **Loading bar at start** — a small card with a bar shows while Macro Studio starts and goes away once it's ready
+- **Always opens in Mini** — and the Mini's menu has a highlighted Full editor button, so it's easy to find
+- **Background pictures everywhere** — a background picture showed only behind Settings; it now shows behind the Mini and the main window too
+- **Hover tips stay readable** — tips on switches and tick boxes could be cut off at the window edge or hidden behind other parts; they now always fit in the window
+
+---
+
 ## v17.00
 
 - **A whole new Macro Studio** — rebuilt from the ground up: every window, menu and box springs open from where you clicked and shrinks back when it closes. Your macros, pictures, settings and Discord bot carry over by themselves
