@@ -1,166 +1,101 @@
 <div align="center">
-  <img src="branding/macro_studio_icon_github.png" width="112" alt="Macro Studio icon">
+  <img src="branding/macro_studio_icon_clean.png" width="112" alt="Macro Studio icon">
   <h1>Macro Studio</h1>
   <p><strong>Record simple. Build advanced.</strong></p>
-  <p>A Windows macro recorder and visual automation studio made by Hamza.</p>
+  <p>A free Windows macro recorder and visual automation studio made by Hamza.</p>
 
   [![Latest release](https://img.shields.io/github/v/release/Hamza122nr2/macro-studio-updates?style=for-the-badge&color=18A8E6)](https://github.com/Hamza122nr2/macro-studio-updates/releases/latest)
   ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-18A8E6?style=for-the-badge&logo=windows)
   ![Free to use](https://img.shields.io/badge/Free-to%20use-22C98A?style=for-the-badge)
+
+  <p><a href="https://github.com/Hamza122nr2/macro-studio-updates/releases/latest/download/MacroStudio-App-Setup.exe"><strong>Download Macro Studio</strong></a></p>
 </div>
 
-## Start here: Mini mode
+![Macro Studio](readme_images/v17-main.png)
 
-<div align="center">
-  <img src="readme_images/showcase-mini.png" width="430" alt="Macro Studio Mini mode">
-</div>
+## Version 17: a whole new Macro Studio
 
-Mini keeps the everyday workflow small: open a macro, record, save, and play. Preferences contain playback speed, continuous playback, hotkeys, always-on-top, hide-on-play, drawing, and the switch to the full editor.
-
-Mini and the full editor use the **same macro**. Start small, then open the full editor only when you want to inspect or build more advanced behavior.
+Rebuilt from the ground up: a faster, smaller app (about 6 MB to download) where every window, menu and box springs open from where you clicked. Your macros, pictures, settings and Discord bot carry over by themselves when you update.
 
 ## How it works
 
 | 1. Record | 2. Edit | 3. Add logic | 4. Run |
 |---|---|---|---|
-| Capture mouse movement, clicks, keys, text, and timing. | Review steps and adjust delays, positions, keys, or playback settings. | Add image/color detection, waits, jumps, paths, folders, or loadouts. | Press the play hotkey, use Mini, or monitor the run in the full editor. |
+| Capture clicks, keys, text, mouse moves and timing. | Fix delays, spots and keys in clean editors with live previews. | Add picture and colour checks, waits, jumps, paths, folders and loadouts. | Press the Play hotkey, use Mini, or watch it run step by step. |
 
-You can use Macro Studio as a straightforward recorder, or keep extending the same macro into a multi-path automation.
-
-## Full editor
-
-![Macro Studio full editor](readme_images/showcase-main-editor.jpg)
-
-The full editor shows the actual order of actions and gives direct access to the main action groups:
-
-- **Mouse** — move, click, scroll, drag, and relative movement.
-- **Text / Key** — key presses, key holds, hotkeys, and instant or timed text.
-- **Wait** — delays and wait-until conditions.
-- **Detect** — image/pixel/color detection, OCR, and screen-aware branching.
-- **Window** — find, focus, restore, or switch windows.
-- **Misc** — folders, loadouts, Discord messages, macro chaining, and Create UI.
-- **Paths** — parallel paths and jumps between actions or paths.
-
-Actions stay visible in one numbered timeline. Folders organize the list without changing playback order, while locked jump targets keep pointing to the intended action when groups are copied or moved.
-
-## Image and color detection
+## Mini: the everyday window
 
 <div align="center">
-  <img src="readme_images/showcase-image-detection.png" width="500" alt="Image and color detection action">
+  <img src="readme_images/v17-mini.png" width="430" alt="Mini window">
 </div>
 
-One **Image / Color Detect** action handles both jobs. Capture a normal image or a single pixel/color, choose the exact search area, set match accuracy and check speed, then decide what happens when it is found or times out.
+Open, record, save and play from a small bar that stays out of the way. Mini and the full editor share the same macro, and switching between them glides.
 
-Detection can also click the found location, save an anchor for a later search, limit tries, or jump to another action. The debugger can test a selected detection and show the best match before you run the whole macro.
+## See it on screen: picture and colour detection
 
-## What you can build
+<div align="center">
+  <img src="readme_images/v17-detect.png" width="520" alt="Image / color detect editor">
+</div>
 
-| Recording and playback | Logic and organization |
-|---|---|
-| Smart, Exact, and Raw mouse recording | Image, pixel/color, OCR, and window detection |
-| Simultaneous held keys and game-friendly input | Parallel paths, normal and dominant jumps |
-| Adjustable speed, loops, delays, and hotkeys | Folders, nested loadouts, locked targets |
-| Mini mode, hide-on-play, always-on-top | Macro chaining and reusable saved macros |
+One "Image / color detect" step waits for a picture or a colour, then clicks it, jumps, or tries again. Pickers freeze the screen first, on every monitor, so nothing moves while you pick. **Find it by picture** turns any click into one that finds its game button wherever it is.
 
-| Monitoring and control | Reliability |
-|---|---|
-| Live debugger with paths, loops, and detection results | Crash recovery and automatic work restoration |
-| Step mode and selected-detection testing | Resolution-aware recorded positions |
-| Discord webhooks and optional bot commands | Background-window detection and restore-window actions |
-| Remote status, screenshots, and playback commands | In-app update checking and update history |
+## Follow window
 
-## Advanced: build a custom controller
+Pick your game window once and every click, area and picture follows it, wherever it is and whatever its size. Record on a small window in a corner, play it back on a big one.
 
-Create UI is an optional visual playback layer for an existing macro. It does **not** reorder, copy, or replace the macro's actions. It gives the same macro an app-like controller with buttons, loadout choices, pages, images, and live playback information.
+## Your look: themes and backgrounds
 
-![Create UI demo](readme_images/create-ui-demo.gif)
+![Themes](readme_images/v17-themes.png)
 
-| Design it visually | Use it as the playback controller |
-|---|---|
-| ![Create UI designer](readme_images/showcase-create-ui-designer.jpg) | ![Create UI runtime](readme_images/showcase-create-ui-runtime.jpg) |
+Four built-in themes, your own themes (share them as a file), and your own picture, GIF or video behind every window. It only moves while you look at it, never while a macro plays.
 
-The designer supports pages, themes, sections, action buttons, nested loadouts, live status fields, custom images/icons, tooltips, templates, multi-select, group dragging, copy/paste, alignment, and snap guides. The normal global Play/Stop hotkey continues to work while the controller is focused, and stopping playback leaves the controller open.
+## Build your own control window
 
-<details>
-<summary><strong>More Create UI examples</strong></summary>
+![Create UI](readme_images/v17-create-ui.png)
 
-| Nested loadout controls | Live playback information |
-|---|---|
-| ![Create UI modes page](readme_images/showcase-create-ui-modes.jpg) | ![Create UI monitor page](readme_images/showcase-create-ui-monitor.jpg) |
+Drag cards into a window of your own: buttons that start the macro or jump to a step, loadout choices, and live Status, Step, Time and Loop. Cards snap into line and can never overlap. Press "Try it" before you save.
 
-</details>
+## Debugger
+
+Click HAMZA / DEBUG and watch each step as it plays. Picture checks say Found or Not found with a match bar and a hint like "so close, lower Match %".
+
+## Discord remote
+
+Control your PC from your phone through your own Discord bot: play, stop, load macros, screenshots, click by name (`!click Play`). Only you can use it, and admin commands can ask on the PC first.
+
+## Safe by default
+
+- **Signed updates**: the app only installs an update signed by Macro Studio.
+- **Other people's macros ask first**: Run command, links that aren't websites, and Discord webhooks from a macro made on another PC ask before they run. Your own never ask.
+- **Shared files are checked**: oversized or broken files are refused, fake pictures removed, network paths cleared.
+- **Your secrets stay locked**: the Discord bot token is encrypted by Windows, never kept in a plain file.
 
 ## Download
 
-1. **[Download MacroStudio-Setup.exe](https://github.com/Hamza122nr2/macro-studio-updates/releases/latest/download/MacroStudio-Setup.exe)** (always the newest version).
-2. Run it.
-3. Click through the setup: pick the standard folder or your own, choose shortcuts, install.
+1. **[Download MacroStudio-App-Setup.exe](https://github.com/Hamza122nr2/macro-studio-updates/releases/latest/download/MacroStudio-App-Setup.exe)** (always the newest version).
+2. Run it and click through the setup.
 
-Already have Macro Studio? Run the new setup anyway: it finds your copy and offers to **update it** in place (your macros and settings stay) or **open its folder**. Updates can also be applied from inside the app.
+If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**. That shows up for new downloads that Windows doesn't know yet.
 
-Windows may show "Windows protected your PC" for a new download because the app isn't signed with a paid certificate. Click **More info → Run anyway**.
-
-### Portable ZIP (no installer)
-
-Prefer a portable copy? Download the Windows ZIP instead, follow the one-time **Unblock before extracting** steps below, then run `MacroStudio.exe` from the extracted folder.
-
-## Important: unblock the ZIP before extracting
-
-Windows marks files downloaded from the internet. If the ZIP is extracted while still blocked, Windows may show warnings for files inside it. Unblock the ZIP first.
-
-### 1. Create a permanent folder and move the ZIP there
-
-Create the folder where you want to keep Macro Studio, move the downloaded ZIP into it, then right-click the ZIP and choose **Properties**.
-
-![Right-click and open Properties](readme_images/1-right-click-properties.png)
-
-### 2. Find the Unblock option
-
-At the bottom of the General tab, the box initially looks like this:
-
-![Unblock unticked](readme_images/2-unblock-unticked.png)
-
-### 3. Tick Unblock
-
-![Unblock ticked](readme_images/3-unblock-ticked.png)
-
-### 4. Click Apply, then OK
-
-After Apply, Windows removes the internet block from the ZIP.
-
-![Properties after Apply](readme_images/4-after-apply.png)
-
-### 5. Extract everything
-
-Right-click the ZIP again, choose **Extract All**, and finish extraction.
-
-![Extract All](readme_images/5-extract-all.png)
-
-After extraction:
-
-- delete the downloaded ZIP;
-- keep the extracted Macro Studio folder in its permanent location;
-- optionally right-click `MacroStudio.exe` and pin it to Start or the taskbar.
+Already have Macro Studio? It updates itself from inside the app, or run the new setup: it updates your copy in place and keeps your macros and settings.
 
 ## Default hotkeys
 
 | Action | Default |
 |---|---:|
 | Play / Stop | `F6` |
-| Stop | `F7` |
 | Record | `F8` |
+| Auto clicker | `F7` |
 | Save | `Ctrl + S` |
 
-Hotkeys, recording mode, playback speed, appearance, Discord controls, sounds, and other behavior can be changed in Settings.
+Change them, and everything else, in Settings.
 
-## Source and safety
+## Source
 
-Macro Studio is **free to use**, but its source code is private. This public repository contains release builds, release notes, documentation, and issue tracking—not the application source.
-
-The Windows build is currently not signed with a paid code-signing certificate, so Windows reputation warnings can still appear on a fresh download. The Unblock steps above prevent the downloaded ZIP marker from being copied into the extracted files.
+Macro Studio is **free to use**; its source code is private. This repository holds the releases, release notes and issue tracking.
 
 ## Feedback
 
 Found a bug or have an idea? [Open a GitHub issue](https://github.com/Hamza122nr2/macro-studio-updates/issues).
 
-See [CHANGELOG.md](CHANGELOG.md) for the complete release history.
+See [CHANGELOG.md](CHANGELOG.md) for the full release history.
