@@ -4,6 +4,15 @@
 
 ---
 
+## v17.02
+
+- **Updates install again** — updating from inside the app could close Macro Studio and then do nothing. The installer now starts before the app closes and shows its progress until the new version opens
+- **Cleaner update box** — no long list anymore: What's new opens the release on GitHub. The box also shows in the Mini, and while the update downloads the window darkens with a progress bar so nothing gets clicked by accident
+- **Start in Mini switch is back** — Settings > Window and the Mini's settings. On by default, so Macro Studio opens as the Mini; turn it off to open the full editor instead
+- **Debugger stops at the right size** — dragging the debugger taller now stops at the step list's header instead of pushing the window's content out at the bottom
+
+---
+
 ## v17.01
 
 - **Hotkeys work while Macro Studio is in front** — Play, Record, the auto clicker and Ctrl+G did nothing while one of Macro Studio's own windows had focus, and "press a key" for a new hotkey never caught the key. Both work everywhere now
