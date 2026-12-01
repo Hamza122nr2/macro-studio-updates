@@ -33,10 +33,6 @@ Open, record, save and play from a small bar that stays out of the way. Mini and
 
 ## See it on screen: picture and colour detection
 
-<div align="center">
-  <img src="readme_images/v17-detect.png" width="520" alt="Image / color detect editor">
-</div>
-
 One "Image / color detect" step waits for a picture or a colour, then clicks it, jumps, or tries again. Pickers freeze the screen first, on every monitor, so nothing moves while you pick. **Find it by picture** turns any click into one that finds its game button wherever it is.
 
 ## Follow window
@@ -73,11 +69,23 @@ Control your PC from your phone through your own Discord bot: play, stop, load m
 ## Download
 
 1. **[Download MacroStudio-App-Setup.exe](https://github.com/Hamza122nr2/macro-studio-updates/releases/latest/download/MacroStudio-App-Setup.exe)** (always the newest version).
-2. Run it and click through the setup.
+2. Open it. Windows asks if you want to run it. That's normal for small free apps: click **Run**.
 
-If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**. That shows up for new downloads that Windows doesn't know yet.
+<div align="center">
+  <img src="readme_images/v17-security-warning.png" width="420" alt="Windows: The publisher could not be verified - click Run">
+</div>
 
-Already have Macro Studio? It updates itself from inside the app, or run the new setup: it updates your copy in place and keeps your macros and settings.
+   If you see a blue "Windows protected your PC" box instead, click **More info**, then **Run anyway**.
+
+3. Click through the setup. That's it.
+
+### Already have Macro Studio?
+
+The app updates itself. You can also run the new setup: it finds your copy and offers **Update it**, which installs over it in the same folder and keeps your macros, pictures and settings.
+
+<div align="center">
+  <img src="readme_images/v17-setup-update.png" width="440" alt="Setup: Macro Studio is already on this PC - Update it">
+</div>
 
 ## Default hotkeys
 
