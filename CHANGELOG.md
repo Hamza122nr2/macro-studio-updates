@@ -4,6 +4,25 @@
 
 ---
 
+## v17.03
+
+- **Play bar** — with Hide on play on, a small see-through bar at the top shows that your macro runs: the current step, loop, speed and your Stop key. Click-through, so it never gets in the way. Settings > Window: move it anywhere, size, see-through, colour, and what it shows (macro name, step name and time running are extras)
+- **Typing a step like 4.7** — typing "4." in a Go to field no longer jumps to step 1 of path 4 before you finish
+- **Move into Macro Actions** — double-clicking a macro file from somewhere else asks again whether to move it into your Macro Actions folder (turn it off in Settings)
+- **Your old macros** — if Macro Studio finds another copy of itself on your PC with macros you don't have (for example an older install the update didn't replace), it offers to copy them, with their pictures, into Macro Actions. Nothing there is changed or deleted
+- **Stop works every time** — after stopping a macro, Play could keep showing "Stop" and the app ignored more Stops. Fixed in the full editor and the Mini
+- **Hotkeys are more reliable** — F6 (and the other hotkeys) could ignore a press now and then, mostly right after the app was in front. Hotkeys also come back by themselves when a macro starts if Windows had switched them off
+- **App always opens** — opening Macro Studio while it was hidden (for example after Hide on play) did nothing. It now always comes up, and it shows again when a run ends in any way
+- **Pictures in the step list** — Image Detect and Comment steps show their picture again where the icon is, so you can tell them apart
+- **Lock stays locked** — a Go to with Lock ticked could lose its lock when saved
+- **Step on screen** — selecting a step (like Mouse move) shows where it acts on screen again
+- **Scrollbar keeps your selection** — dragging the step list's scrollbar no longer unselects your steps
+- **Double-click to edit times** — double-clicking Delay or Duration edits the number in place again
+- **Pick a window** — Change window and Window detect have a Pick button again: press it, switch to the window, and after 3 seconds it takes that window's title
+- **Crash log** — if Macro Studio crashes, crash.log in %LOCALAPPDATA%\Macro_Studio-By_Hamza says where, so it can be fixed
+
+---
+
 ## v17.02
 
 - **Updates install again** — updating from inside the app could close Macro Studio and then do nothing. The installer now starts before the app closes and shows its progress until the new version opens
