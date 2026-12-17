@@ -4,6 +4,16 @@
 
 ---
 
+## v17.04
+
+- **Step on screen + Play bar always on top** — the on-screen preview of a selected step and the Play bar now sit above every window, also Macro Studio itself when it's always on top, and they come back on top when you click into the app
+- **Delay / Duration never open the editor** — clicking or double-clicking those numbers (any number of times) only edits them in place; steps without a time do nothing there
+- **Discord bot tells you why it ignores commands** — a new bot needs "Message Content Intent" switched on in the Discord Developer Portal, or it can post but never read your commands. Test in Settings now checks this, and if you type a command without it the bot answers with what to switch on
+- **Draw (Ctrl+G) can't freeze you anymore** — the colour/Undo/Done bar is now part of the drawing itself, so it's always there when the screen freezes (before, it could fail to show and leave no way out). Right-click also finishes drawing, and a stroke can no longer keep drawing after you let go
+- **Much less memory with a background** — a background video, GIF or picture now plays only in the window you're using; every other window (also the hidden ones kept ready) shows a small still picture of it. Before, each window ran its own copy of the video
+
+---
+
 ## v17.03
 
 - **Play bar** — with Hide on play on, a small see-through bar at the top shows that your macro runs: the current step, loop, speed and your Stop key. Click-through, so it never gets in the way. Settings > Window: move it anywhere, size, see-through, colour, and what it shows (macro name, step name and time running are extras)
