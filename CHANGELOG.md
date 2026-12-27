@@ -4,6 +4,19 @@
 
 ---
 
+## v17.05
+
+- **Macros fit your screen again** — a macro made on another screen size asks "Adjust" or "Keep" when you open it. Macros built without recording never saved their screen size, and a second question could answer this one before you saw it. If you made a macro in v17 without recording, save it once more before you share it
+- **Macro Studio comes back by itself** — if the app or the part of Windows that draws it crashes, it starts again on its own, offers your unsaved work, and turns your auto clicker back on (minimized, so it never clicks on itself). A crash is now always written to `crash.log`
+- **Fixed a possible crash with a bad internet connection** — a web request that took too long could take the whole app down, mostly on long runs
+- **Hotkey steps press the whole combo** — combos like Alt+F4, Ctrl+R or Win+D skipped Ctrl, Alt, Shift, Win and the F keys, so Alt+F4 did nothing and Ctrl+R only typed "r". Fixed in macros and for the Discord bot's `!hotkey`. `!hotkey alt + f4` with spaces works too
+- **Your hotkeys work from Discord** — `!key f6` (or whatever your Play, Record or Auto clicker key is) now really starts and stops it, like pressing it on the PC
+- **Hold a key from Discord** — `!hkey w 500ms` keeps W down for half a second, `!hkey shift+w 2s` holds both. `!add hkey w 2s` puts it in the macro
+- **Video from Discord** — `!live 5s` records your screen and posts the video in the chat (up to 30 seconds)
+- **New `!help`** — it lists every command now, and `help` behind any command (`!live help`, `!hkey help`) shows examples and details for it
+
+---
+
 ## v17.04
 
 - **Step on screen + Play bar always on top** — the on-screen preview of a selected step and the Play bar now sit above every window, also Macro Studio itself when it's always on top, and they come back on top when you click into the app
