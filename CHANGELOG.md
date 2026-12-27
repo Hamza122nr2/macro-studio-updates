@@ -4,6 +4,13 @@
 
 ---
 
+## v17.06
+
+- **Adjust works for older macros too** — a macro with no saved screen size, but with spots that are off your screen, now asks "Adjust" or "Keep" as well. It fills in the likely size of the screen it was made on, and you can change it
+- **Every save stores your screen size** — saving a macro always writes the size of the screen you're on now, also over an older one
+
+---
+
 ## v17.05
 
 - **Macros fit your screen again** — a macro made on another screen size asks "Adjust" or "Keep" when you open it. Macros built without recording never saved their screen size, and a second question could answer this one before you saw it. If you made a macro in v17 without recording, save it once more before you share it
