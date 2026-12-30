@@ -4,6 +4,14 @@
 
 ---
 
+## v17.07
+
+- **AI helper (beta): say it, and it builds the macro** — the new AI button opens a box where you write (or say) things like "press E, wait 2 seconds, click the shop, do that 10 times". You see the steps first and press Add, or just say what to change. It also opens, saves and plays macros, changes settings and answers questions about the app. Changes to the whole macro work too ("lock everything that can be locked", "change every E to F"), and so do problems ("it clicks buy before the shop is open, fix it"). It's an optional download (about 180 MB), free, runs only on your PC, works offline, and uses memory only while its box is open. Switch it off or remove it any time in Settings > AI
+- **New uninstall screen** — it shows what gets removed and what stays, closes Macro Studio if it's still open, and removes the AI helper too. Your macros, pictures and settings are always kept
+- **Stop lets go of held keys** — stopping a macro half way no longer leaves a key or mouse button pressed that a "Key down" step or a recording was holding
+
+---
+
 ## v17.06
 
 - **Adjust works for older macros too** — a macro with no saved screen size, but with spots that are off your screen, now asks "Adjust" or "Keep" as well. It fills in the likely size of the screen it was made on, and you can change it
@@ -668,7 +676,7 @@
 
 ## v15.31
 
-- **Discord bot replies look much cleaner now (experimental)** — the control bot now uses a shared polished embed style with consistent colors, footer, timestamps and safer trimming, plus cleaner action/settings/live-position cards
+- **Discord bot replies look much cleaner now** — the control bot now uses a shared polished embed style with consistent colors, footer, timestamps and safer trimming, plus cleaner action/settings/live-position cards
 - **Discord commands now have focused help** — commands such as `settings help`, `action help`, `loadout help`, `speed help` and `autoshot help` now show specific command instructions instead of only the big general help card
 - **`action` and `actions` are clearer** — `action` now opens the action command guide, while `actions` is the one that lists your macro steps, so the two commands no longer feel mixed up
 
@@ -689,19 +697,19 @@
 
 ## v15.28
 
-- **Even more Discord control (experimental)** — `info` (quick macro summary), `paths` (each path's steps, loop count and live position), and `loopdelay <ms>`. You can now also build macros remotely: `action add <type> …` (delay/key/text/click/comment/link/stop), and per-step `move <pos>`, `dup`, and jump `target` editing
+- **Even more Discord control** — `info` (quick macro summary), `paths` (each path's steps, loop count and live position), and `loopdelay <ms>`. You can now also build macros remotely: `action add <type> …` (delay/key/text/click/comment/link/stop), and per-step `move <pos>`, `dup`, and jump `target` editing
 
 ---
 
 ## v15.27
 
-- **Edit actions from Discord + cleaner bot UI (experimental)** — `action <step>` now lets you change a step live: `delay`, `key`, `text`, `x`/`y`, `button`, `clicks`, jump `target`, loadout `set`, or `delete`. The `actions` list is grouped by path with folders shown and their actions indented, and the bot's help/replies were restyled to match Macro Studio
+- **Edit actions from Discord + cleaner bot UI** — `action <step>` now lets you change a step live: `delay`, `key`, `text`, `x`/`y`, `button`, `clicks`, jump `target`, loadout `set`, or `delete`. The `actions` list is grouped by path with folders shown and their actions indented, and the bot's help/replies were restyled to match Macro Studio
 
 ---
 
 ## v15.26
 
-- **More Discord control (experimental)** — new `restart` command, plus `actions` / `action <step>` to browse steps and `loadout <step> <group>` to switch loadout scenarios remotely
+- **More Discord control** — new `restart` command, plus `actions` / `action <step>` to browse steps and `loadout <step> <group>` to switch loadout scenarios remotely
 - **Mini "start new macro when recording" now really starts fresh** — it was recording into the previously-selected path instead of a clean new macro. Recording in mini with that option on now properly begins a brand-new macro on the Main path
 - **Uncombine a loadout** — right-click a Loadout action and choose "Uncombine" to split it back into its folders (each group becomes a folder again with its actions)
 - **Detect window can now target the actual app, not just the title** — "Detect window" has a new "Match by" option: match the window title, or the app's program name. Pick "App (.exe name)" with "Roblox" to detect the real Roblox client (RobloxPlayerBeta.exe) and ignore browser tabs that just have "Roblox" in their title
@@ -792,9 +800,9 @@
 - **Path numbers stay correct after editing** — changing a step's delay/timing in a parallel path no longer resets its numbers from "5.1, 5.2…" back to "1, 2…"
 - **Warning before deleting a path with actions** — clicking a path's × when it still has steps in it now asks first, with a "Don't show this again" option
 - **Path tabs always fit the window** — when you have many paths or a smaller window, the path tabs now shrink so every path stays visible instead of running off the edge
-- **Discord bot help is clearer (experimental)** — command examples now show `<step>` / `<number>` placeholders instead of fixed sample values, and the "experimental" tag sits next to the bot's name
-- **Discord status shows more (experimental)** — `status` now also tells you when auto-announce or auto-screenshot is on, including how often screenshots are taken
-- **Discord auto-screenshot accepts time units (experimental)** — set the interval as `30s`, `5m`, `4h`, etc., not just a number of seconds
+- **Discord bot help is clearer** — command examples now show `<step>` / `<number>` placeholders instead of fixed sample values, and the "experimental" tag sits next to the bot's name
+- **Discord status shows more** — `status` now also tells you when auto-announce or auto-screenshot is on, including how often screenshots are taken
+- **Discord auto-screenshot accepts time units** — set the interval as `30s`, `5m`, `4h`, etc., not just a number of seconds
 
 ---
 
@@ -820,7 +828,7 @@
 
 ## v15.10
 
-- **Discord bot commands no longer need a space after the prefix (experimental)** — you can now type the command right after your prefix, so `!help` works just as well as `! help` (and `!ms play` or `!msplay` both work). Both styles are accepted
+- **Discord bot commands no longer need a space after the prefix** — you can now type the command right after your prefix, so `!help` works just as well as `! help` (and `!ms play` or `!msplay` both work). Both styles are accepted
 
 ---
 
@@ -832,20 +840,20 @@
 
 ## v15.08
 
-- **The Discord bot's messages now look like clean cards (experimental)** — the bot's replies (help, status, where, settings, screenshots and the rest) are now proper color-coded Discord embeds with titled sections instead of plain text, so they're far nicer to look at and much easier to scan for the command you want
+- **The Discord bot's messages now look like clean cards** — the bot's replies (help, status, where, settings, screenshots and the rest) are now proper color-coded Discord embeds with titled sections instead of plain text, so they're far nicer to look at and much easier to scan for the command you want
 
 ---
 
 ## v15.07
 
-- **A lot more Discord bot commands (experimental)** — the Discord control bot can now do much more from chat: change playback `speed` and `loop` count, `jump` / `playfrom` to a step, see exactly `where` each path is right now, take a `shot` (screenshot) or have it auto-send screenshots on a timer with `autoshot` (without interrupting your macro), `list` and `load` your saved macros, and change app `settings`. The command prefix is now fully changeable (no longer stuck on `!ms`), `help` explains every command, and it can announce in your channel when a macro finishes
+- **A lot more Discord bot commands** — the Discord control bot can now do much more from chat: change playback `speed` and `loop` count, `jump` / `playfrom` to a step, see exactly `where` each path is right now, take a `shot` (screenshot) or have it auto-send screenshots on a timer with `autoshot` (without interrupting your macro), `list` and `load` your saved macros, and change app `settings`. The command prefix is now fully changeable (no longer stuck on `!ms`), `help` explains every command, and it can announce in your channel when a macro finishes
 - **What's New now shows everything you missed when updating from an older version** — if you hadn't updated in a while, the What's New card only showed the newest version's notes; now it shows a scrollable history of recent releases so you can catch up on everything that changed since you were last up to date
 
 ---
 
 ## v15.06
 
-- **New (experimental): control your macro from Discord** — you can now connect your own Discord bot and run your macro with simple chat commands: `!ms play`, `!ms stop`, `!ms pause`, `!ms resume`, `!ms jump 1.1`, and `!ms status`. It's off by default, set up entirely in Settings → Discord bot (experimental), and only your own Discord account can command it — so it's private to you. Each person uses their own bot, so it only ever controls their own macro
+- **New: control your macro from Discord** — you can now connect your own Discord bot and run your macro with simple chat commands: `!ms play`, `!ms stop`, `!ms pause`, `!ms resume`, `!ms jump 1.1`, and `!ms status`. It's off by default, set up entirely in Settings → Discord bot, and only your own Discord account can command it — so it's private to you. Each person uses their own bot, so it only ever controls their own macro
 - **No more lag when deleting or rearranging lots of actions** — large macros (especially ones with image-detection steps) used to freeze for a while when you deleted or moved many actions at once; the action list now reuses image previews instead of rebuilding every one from scratch each time, so it stays snappy
 - **Path step numbers always match the open path** — fixed a glitch where a path tab could look selected while the list showed another path's numbering (e.g. Path 5 highlighted but steps shown as 1, 2, 3); the highlighted tab now always matches what's actually on screen
 
