@@ -4,6 +4,14 @@
 
 ---
 
+## v17.08
+
+- **AI helper: it asks when it can't know** — "equip venom" or "shoot at it" could be any key, so it asks you how, one question at a time, and remembers your answers. For things you equip it also asks if pressing again takes it off, and then only presses when it isn't on yet
+- **AI helper: colors without a picture** — say "when something pure white shows up at the top left" and it looks for exactly that color, only in that part of the screen. "Make it color, not image" or "only at the bottom" changes it
+- **AI helper: "whenever" keeps watching** — "whenever red shows up, press E" now does it every time it shows up, not just once
+
+---
+
 ## v17.07
 
 - **AI helper (beta): say it, and it builds the macro** — the new AI button opens a box where you write (or say) things like "press E, wait 2 seconds, click the shop, do that 10 times". You see the steps first and press Add, or just say what to change. It also opens, saves and plays macros, changes settings and answers questions about the app. Changes to the whole macro work too ("lock everything that can be locked", "change every E to F"), and so do problems ("it clicks buy before the shop is open, fix it"). It's an optional download (about 180 MB), free, runs only on your PC, works offline, and uses memory only while its box is open. Switch it off or remove it any time in Settings > AI
